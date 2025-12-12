@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceito de Regressão Linear Simples</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo do site" class="logo">
+        <h1>Regressão Linear Simples</h1>
+
+        <nav>
+            <a href="conceito.html" class="active">Conceito</a>
+            <a href="programa.html">Calculadora</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+    <h2>O que é Regressão Linear Simples?</h2>
+    <p>
+        A regressão linear simples é uma técnica estatística utilizada para analisar e prever a relação entre
+        duas variáveis. Ela estuda como uma variável influencia a outra, traçando uma linha reta que melhor
+        representa essa relação.
+    </p>
+
+    <p>
+        Em outras palavras, buscamos responder perguntas como: <em>"O que acontece com Y quando X aumenta?"</em>.
+        Essa análise é útil em diversas áreas, como economia, engenharia, meteorologia, saúde e ciência de dados.
+    </p>
+
+    <h3>Como funciona?</h3>
+    <p>
+        O modelo tenta encontrar uma reta que melhor se ajusta aos dados observados. Essa reta representa a
+        tendência geral entre as variáveis e pode ser usada para fazer previsões.
+    </p>
+    <p>
+        O processo para encontrar essa reta envolve minimizar os erros entre os valores reais e os valores
+        previstos — isso é feito pelo método dos <strong>Mínimos Quadrados</strong>, que garante que a linha encontrada
+        seja a melhor possível dentro do modelo linear.
+    </p>
+
+    <h3>Exemplo usado neste site</h3>
+    <p>
+        Neste projeto, utilizamos:
+    </p>
+    <ul>
+        <li><strong>Temperatura (X)</strong> como a variável independente</li>
+        <li><strong>Consumo de energia (Y)</strong> como a variável dependente</li>
+    </ul>
+
+    <p>
+        A ideia é simples: quanto maior a temperatura, maior tende a ser o uso de equipamentos como ar-condicionado
+        e ventiladores, o que naturalmente aumenta o consumo de energia. A regressão linear permite estimar esse
+        consumo com base em uma temperatura específica.
+    </p>
+
+    <h3>Fórmula do modelo</h3>
+
+    <div class="formula">
+        <strong>Y = aX + b</strong>
+    </div>
+
+    <p>
+        Onde:
+    </p>
+    <ul>
+        <li><strong>a</strong>: coeficiente angular — indica o quanto Y aumenta (ou diminui) quando X aumenta 1 unidade.</li>
+        <li><strong>b</strong>: intercepto — valor de Y quando X = 0.</li>
+        <li><strong>X</strong>: valor de entrada (temperatura).</li>
+        <li><strong>Y</strong>: saída prevista (consumo de energia).</li>
+    </ul>
+
+    <h3>Interpretando os coeficientes</h3>
+    <p>
+        Suponha que:
+    </p>
+
+    <ul>
+        <li><strong>a = 1.8</strong> → a cada 1°C a mais, o consumo aumenta em 1,8 kWh.</li>
+        <li><strong>b = 15</strong> → mesmo com 0°C, já existe um consumo mínimo de 15 kWh.</li>
+    </ul>
+
+    <p>
+        Assim, se a temperatura for 30°C:
+    </p>
+
+    <div class="formula">
+        <strong>Y = 1.8 × 30 + 15 = 69 kWh</strong>
+    </div>
+
+    <p>
+        Ou seja, o modelo estima um consumo de 69 kWh nesse dia.
+    </p>
+
+    <h3>Quando usar a regressão linear simples?</h3>
+    <p>
+        Ela é ideal quando existe uma relação aproximadamente linear entre duas variáveis. Exemplos reais incluem:
+    </p>
+
+    <ul>
+        <li>Previsão de gastos com base na renda.</li>
+        <li>Estimativa de altura com base na idade.</li>
+        <li>Previsão de vendas em função da temperatura.</li>
+        <li>Consumo de energia em função do clima (como neste site).</li>
+    </ul>
+
+    <h3>Vantagens</h3>
+    <ul>
+        <li>Fácil de entender e implementar.</li>
+        <li>Requer poucos dados.</li>
+        <li>É rápida e eficiente.</li>
+    </ul>
+
+    <h3>Limitações</h3>
+    <ul>
+        <li>Funciona apenas quando a relação tende a ser linear.</li>
+        <li>Não lida bem com grandes variações ou comportamentos não lineares.</li>
+        <li>Sensível a valores muito fora do padrão (outliers).</li>
+    </ul>
+
+
+    <!-- ----------------------------- -->
+    <!-- NOVA SEÇÃO: MACHINE LEARNING  -->
+    <!-- ----------------------------- -->
+
+    <h2>O que é Machine Learning?</h2>
+    <p>
+        Machine Learning, ou Aprendizado de Máquina, é uma área da inteligência artificial que permite que computadores
+        aprendam padrões diretamente a partir de dados. Em vez de serem programados com regras fixas, eles ajustam seu
+        comportamento com base em exemplos e experiências anteriores.
+    </p>
+    <p>
+        Técnicas de Machine Learning são amplamente usadas para prever resultados, classificar informações, detectar anomalias
+        e automatizar decisões — incluindo modelos como a regressão linear simples apresentada neste site.
+    </p>
+
+
+    <!-- ----------------------------- -->
+    <!-- NOVA SEÇÃO: DEEP LEARNING     -->
+    <!-- ----------------------------- -->
+
+    <h2>O que é Deep Learning?</h2>
+    <p>
+        Deep Learning é um subcampo do Machine Learning que utiliza redes neurais artificiais com várias camadas,
+        capazes de aprender representações complexas dos dados. Esse tipo de aprendizado é inspirado no funcionamento
+        do cérebro humano.
+    </p>
+    <p>
+        Ele é especialmente eficaz em tarefas como reconhecimento de imagens, voz, textos e padrões altamente complexos,
+        exigindo grandes volumes de dados e maior capacidade computacional. É uma das tecnologias mais avançadas da IA atual.
+    </p>
+
+</section>
+
+    </main>
+
+</body>
+</html>

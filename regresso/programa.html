@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão de Consumo de Energia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo do site" class="logo">
+        <h1>Previsão de Consumo de Energia</h1>
+
+        <nav>
+            <a href="conceito.html">Conceito</a>
+            <a href="programa.html" class="active">Calculadora</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Insira a temperatura para prever o consumo (kWh)</h2>
+
+            <label for="tempInput">Temperatura (°C):</label>
+            <input type="number" id="tempInput" placeholder="Ex: 30">
+
+            <button onclick="calcular()">Prever Consumo</button>
+
+            <h3 id="resultado">Resultado aparecerá aqui...</h3>
+        </section>
+    </main>
+
+    <script>
+        const a = 1.8;
+        const b = 15;
+
+        function calcular() {
+            const temp = Number(document.getElementById("tempInput").value);
+
+            if (isNaN(temp)) {
+                document.getElementById("resultado").innerText =
+                    "Por favor, insira um número válido!";
+                return;
+            }
+
+            const consumo = a * temp + b;
+
+            document.getElementById("resultado").innerText =
+                `Consumo estimado: ${consumo.toFixed(2)} kWh`;
+        }
+    </script>
+
+</body>
+</html>
